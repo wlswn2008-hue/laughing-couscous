@@ -1,0 +1,19 @@
+﻿오후 8:44에 빌드를 시작함...
+1>------ 빌드 시작: 프로젝트: Chaoter1, 구성: Debug x64 ------
+1>  solution.cpp
+1>C:\Users\ASUS\source\repos\lecture\Chaoter1\solution.cpp(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+1>C:\Users\ASUS\source\repos\lecture\Chaoter1\solution.cpp(5,81): error C2440: '=': 'int'에서 'int *'(으)로 변환할 수 없습니다.
+1>      C:\Users\ASUS\source\repos\lecture\Chaoter1\solution.cpp(5,81):
+1>      정수 계열 형식에서 포인터 형식으로 변환하려면 reinterpret_cast, C 스타일 캐스트 또는 괄호가 있는 함수 스타일 캐스트가 필요합니다.
+1>C:\Users\ASUS\source\repos\lecture\Chaoter1\solution.cpp(6,81): error C2440: '=': 'int'에서 'int *'(으)로 변환할 수 없습니다.
+1>      C:\Users\ASUS\source\repos\lecture\Chaoter1\solution.cpp(6,81):
+1>      정수 계열 형식에서 포인터 형식으로 변환하려면 reinterpret_cast, C 스타일 캐스트 또는 괄호가 있는 함수 스타일 캐스트가 필요합니다.
+1>C:\Users\ASUS\source\repos\lecture\Chaoter1\solution.cpp(38,5): error C2664: 'void setPotion(int,int *,int *)': 인수 2을(를) 'int'에서 'int *'(으)로 변환할 수 없습니다.
+1>      C:\Users\ASUS\source\repos\lecture\Chaoter1\solution.cpp(38,59):
+1>      정수 계열 형식에서 포인터 형식으로 변환하려면 reinterpret_cast, C 스타일 캐스트 또는 괄호가 있는 함수 스타일 캐스트가 필요합니다.
+1>      C:\Users\ASUS\source\repos\lecture\Chaoter1\solution.cpp(4,6):
+1>      'setPotion' 선언을 참조하십시오.
+1>      C:\Users\ASUS\source\repos\lecture\Chaoter1\solution.cpp(38,5):
+1>      인수 목록 '(int, int, int)'을(를) 일치시키는 동안
+========== 빌드: 0개 성공, 1개 실패, 0개 최신 상태, 0개 건너뜀 ==========
+========== 빌드이(가) 오후 8:44에 완료되었으며, 00.732 초이(가) 걸림 ==========
