@@ -10,7 +10,7 @@ void setPotion(int count, int* p_HPPotion, int* p_MPPotion)
 int main()
 {
     const int SIZE = 4;
-    int stat[SIZE] = { 0 };
+    int stat[SIZE] = {0};
 
     while (1)
     {
